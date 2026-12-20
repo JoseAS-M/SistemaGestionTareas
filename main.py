@@ -26,7 +26,7 @@ def completar_tarea(numero):
         print("Numero de tarea no valido")
 
 
-print("Bienvenido al modulo de inicio de sesion")
+print("Bienvenido al Sistema de Gestion de Tareas - Login y Reportes")
 
 agregar_tarea("Estudiar programacion")
 agregar_tarea("Realizar deberes")
