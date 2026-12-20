@@ -1,0 +1,7 @@
+NOTAS DEL PROYECTO
+
+Proyecto: Sistema de Gestión de Tareas.
+Lenguaje: Python.
+Herramienta de control de versiones: Git.
+
+Primera versión del proyecto.
