@@ -1,4 +1,13 @@
 # Sistema de Gestión de Tareas
 
+tareas = []
+
+# Funcion para agregar nuevas tareas
+def agregar_tarea(nombre):
+    tareas.append(nombre)
+    print("Tarea agregada correctamente")
+
+
 print("Bienvenido al Sistema de Gestion de Tareas")
-print("Proyecto creado para practicar Git")
+
+agregar_tarea("Estudiar programacion")
