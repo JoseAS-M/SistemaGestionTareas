@@ -1,8 +1,20 @@
 # Sistema de Gestión de Tareas
 
-Este proyecto permite gestionar tareas
-mediante un programa desarrollado en Python.
+Programa desarrollado en Python para
+administrar tareas de manera sencilla.
+
+## Funcionalidades
+
+- Registrar nuevas tareas.
+- Consultar tareas registradas.
+- Marcar tareas como completadas.
+
+## Tecnologías utilizadas
+
+- Python.
+- Git.
 
 ## Objetivo
 
-Practicar el uso de Git y el control de versiones.
+Aplicar los conocimientos de programación
+y control de versiones mediante Git.

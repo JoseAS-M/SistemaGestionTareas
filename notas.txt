@@ -1,7 +1,9 @@
-NOTAS DEL PROYECTO
 
-Proyecto: Sistema de Gestión de Tareas.
-Lenguaje: Python.
-Herramienta de control de versiones: Git.
+FUNCIONALIDADES IMPLEMENTADAS
 
-Primera versión del proyecto.
+1. Registro de tareas.
+2. Consulta de tareas.
+3. Completar tareas.
+
+Se completó la quinta actualización
+del proyecto.
